@@ -1,0 +1,1 @@
+import"./core-C9VaBKBY.js";import{t as e}from"./event-Dtn51-yo.js";async function t(t){return await e(`deep-link://new-url`,e=>{t(e.payload)})}export{t as onOpenUrl};

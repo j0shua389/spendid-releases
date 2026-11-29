@@ -1,0 +1,1 @@
+import{r as e}from"./core-C9VaBKBY.js";import{t}from"./event-Dtn51-yo.js";async function n(t){return await e(`plugin:oauth|start`,{config:t})}async function r(t){await e(`plugin:oauth|cancel`,{port:t})}function i(e){return t(`oauth://url`,t=>{e(t.payload)})}export{r as cancel,i as onUrl,n as start};
