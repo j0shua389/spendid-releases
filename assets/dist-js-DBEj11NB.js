@@ -1,0 +1,1 @@
+import{r as e}from"./core-C9VaBKBY.js";var t;(function(e){e[e.None=0]=`None`,e[e.TouchID=1]=`TouchID`,e[e.FaceID=2]=`FaceID`,e[e.Iris=3]=`Iris`})(t||={});async function n(){return await e(`plugin:biometric|status`)}async function r(t,n){await e(`plugin:biometric|authenticate`,{reason:t,...n})}export{r as authenticate,n as checkStatus};
